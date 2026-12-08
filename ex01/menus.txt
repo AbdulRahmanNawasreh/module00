@@ -1,69 +1,66 @@
 FOOD SPOTTED IN THE FRIDGE
-
 - Skyr yogurt
 - Strawberries
-- Plain yogurt
-- Cream cheese (St Moret)
-- Butter
-- Eggs
-- Packaged meat (appears to be chicken or sliced meat; check the packaging)
-- Sliced cheese
-- Cherry tomatoes
-- Tomatoes
-- Lettuce and salad greens
-- Shredded carrots
+- Grapes
+- Apples, pears, and oranges
+- Pineapple chunks
 - Carrots
 - Red and green bell peppers
-- Grapes
-- Melon
-- Apples and other fruit
+- Lettuce and leafy greens
+- Shredded carrots
+- Cherry tomatoes and regular tomatoes
+- Eggs
+- Sliced ham or cold cuts
+- Ground meat (appears to be beef)
+- Sliced cheese
+- Cream cheese (St Moret)
+- Plain yogurt and other yogurt tubs
 - Prepared salad
-- Pickles
-- Mustard
-- Ketchup
-- Mayonnaise
-- Tomato sauce
 - Milk
+- Almond milk
 - Orange juice
-- Almond milk (Alpro Amande)
-- Soft drinks and bottled water
+- Orange drink
+- Cola
+- Pickles and other preserved vegetables
+- Ketchup
+- Mustard
+- Mayonnaise
+- Other sauces and condiments
+- Bottled water and sparkling water
 
 DINNERS FOR THE NEXT 5 DAYS
+
 | Day | Dish | People | Fridge items used | Preparation time |
 |-----|------|--------|-------------------|------------------|
-| Day 1 | Vegetable and cheese omelets with a fresh tomato salad | 4 | Eggs, tomatoes, bell peppers, cheese, lettuce, yogurt | 20 minutes |
-| Day 2 | Chicken and vegetable pasta | 4 | Chicken (if confirmed), cherry tomatoes, bell peppers, tomato sauce, cheese | 25 minutes |
-| Day 3 | Chicken and vegetable wraps with yogurt sauce | 5 | Chicken (if confirmed), lettuce, tomatoes, carrots, bell peppers, yogurt | 25 minutes |
-| Day 4 | Quick cheese and vegetable fried rice | 4 | Eggs, carrots, bell peppers, peas (if available), cheese | 25 minutes |
-| Day 5 | Tomato, cheese, and egg sandwiches with a side salad | 4 | Eggs, tomatoes, cheese, lettuce, yogurt | 20 minutes |
+| Day 1 | Quick beef and vegetable tomato pasta | 4 | Ground beef, cherry tomatoes, carrots, bell peppers, sliced cheese | 25 minutes |
+| Day 2 | Ham and cheese omelets with fresh salad | 4 | Eggs, sliced ham, cheese, lettuce, tomatoes, carrots, yogurt | 20 minutes |
+| Day 3 | Chicken and vegetable rice bowls (nut-free) | 5 | Bell peppers, carrots, tomatoes, lettuce, yogurt | 30 minutes |
+| Day 4 | Ham, cream cheese, and vegetable wraps | 4 | Sliced ham, St Moret cream cheese, lettuce, carrots, bell peppers, tomatoes | 15 minutes |
+| Day 5 | Cheese and vegetable frittata with fruit | 4 | Eggs, sliced cheese, tomatoes, bell peppers, leafy greens, apples or pears | 25 minutes |
 
 SHOPPING LIST
-Aisle: Pasta, rice and grains
+
+Aisle: Pasta and grains
 | Item | Estimated price (JOD) |
-|------|-----------------------|
+|------|----------------------|
 | Pasta (500 g) | 1.00 |
 | Rice (1 kg) | 1.50 |
-| Tortilla wraps (pack) | 1.50 |
+| Tortilla wraps (1 pack) | 1.50 |
 
 Aisle: Meat and poultry
 | Item | Estimated price (JOD) |
-|------|-----------------------|
-| Chicken breast (1 kg, if not enough in fridge) | 5.00 |
-
-Aisle: Frozen vegetables
-| Item | Estimated price (JOD) |
-|------|-----------------------|
-| Frozen peas (500 g) | 1.25 |
+|------|----------------------|
+| Chicken breast (700 g) | 4.50 |
 
 Aisle: Bakery
 | Item | Estimated price (JOD) |
-|------|-----------------------|
+|------|----------------------|
 | Bread (1 loaf) | 0.75 |
 
-Aisle: Pantry and seasonings
+Aisle: Pantry and cooking
 | Item | Estimated price (JOD) |
-|------|-----------------------|
-| Olive oil (if needed) | 4.00 |
-| Salt, pepper, and paprika (if needed) | 2.00 |
+|------|----------------------|
+| Tomato passata or canned tomatoes | 1.00 |
+| Cooking oil (if needed) | 2.00 |
 
-Total: 17.00 JOD
+Total: 12.25 JOD
